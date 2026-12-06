@@ -1,0 +1,23 @@
+{
+  "name": "secure-connect-lab4",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web Dev III Lab 4 - Secure Connect and Communication Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "chat": "node chat.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^6.15.0",
+    "socket.io": "^4.8.1",
+    "socket.io-client": "^4.8.1"
+  }
+}
